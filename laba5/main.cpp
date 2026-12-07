@@ -180,3 +180,69 @@ double movingAverage(const RingBuffer<U, N>& buffer) {
 
     return sum / buffer.count;
 }
+
+int main() {
+    RingBuffer<double, 5> temperatures;
+
+    ifstream file("data.txt");
+
+    if (!file.is_open()) {
+        cout << "Не удалось открыть файл data.txt" << endl;
+        return 1;
+    }
+
+    double value;
+    int loaded = 0;
+
+    while (loaded < 10 && file >> value) {
+        temperatures.push(value);
+        ++loaded;
+    }
+
+    file.close();
+
+    if (loaded != 10) {
+        cout << "В файле должно быть 10 числовых значений" << endl;
+        return 1;
+    }
+
+    cout << "Загружено значений: " << loaded << endl;
+
+    cout << "\nПоследние пять измерений: ";
+    printBuffer(temperatures);
+
+    cout << "Первый элемент: " << temperatures.front() << endl;
+    cout << "Последний элемент: " << temperatures.back() << endl;
+
+    cout << "Скользящее среднее: "
+         << movingAverage(temperatures) << endl;
+
+    cout << "\nИзвлеченный элемент: "
+         << temperatures.pop() << endl;
+
+    cout << "Буфер после pop(): ";
+    printBuffer(temperatures);
+
+    RingBuffer<int, 8> numbers;
+
+    numbers.push(10);
+    numbers.push(20);
+    numbers.push(30);
+
+    cout << "\nЦелочисленный буфер: ";
+    printBuffer(numbers);
+
+    RingBuffer<string, 3> messages;
+
+    messages.push("Start");
+    messages.push("Working");
+    messages.push("Finish");
+
+    cout << "Строковый буфер: ";
+    printBuffer(messages);
+
+    cout << "\nМаксимальная емкость всех буферов: "
+         << RingBuffer<double, 5>::getMaxCapacity() << endl;
+
+    return 0;
+}

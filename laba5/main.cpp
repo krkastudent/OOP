@@ -159,3 +159,24 @@ void printBuffer<double, 5>(const RingBuffer<double, 5>& buffer) {
     cout.unsetf(ios::fixed);
     cout << setprecision(6);
 }
+
+template <typename U, size_t N>
+double movingAverage(const RingBuffer<U, N>& buffer) {
+
+    static_assert(is_arithmetic<U>::value,
+                  "Среднее можно вычислить только для чисел");
+
+    if (buffer.count == 0) {
+        return 0.0;
+    }
+
+    double sum = 0;
+
+    for (size_t i = 0; i < buffer.count; ++i) {
+        size_t index = (buffer.head + i) % N;
+
+        sum += static_cast<double>(buffer.data[index]);
+    }
+
+    return sum / buffer.count;
+}

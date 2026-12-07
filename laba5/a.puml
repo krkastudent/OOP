@@ -1,0 +1,44 @@
+@startuml
+
+title Лабораторная работа №5 Кольцевой буфер
+
+class "RingBuffer<T, Capacity>" as RingBuffer {
+    - data : T[Capacity]
+    - head : size_t
+    - count : size_t
+    + push(value) : void
+    + pop() : T
+    + front() : T
+    + back() : T
+    + size() : size_t
+    + empty() : bool
+    + getMaxCapacity() : size_t
+}
+
+class BufferStatistics {
+    {static} maxCapacity : size_t
+}
+
+class "ElementCopy<T>" as ElementCopy {
+    + copy(destination, source) : void
+}
+
+class "ElementCopy<T, true>" as ElementCopySpecial {
+    + copy(destination, source) : void
+}
+
+class "printBuffer<T, Capacity>" as PrintBuffer {
+    + printBuffer(buffer) : void
+}
+
+class "movingAverage<U, N>" as MovingAverage {
+    + movingAverage(buffer) : double
+}
+
+RingBuffer --> ElementCopy 
+RingBuffer --> BufferStatistics
+RingBuffer ..> MovingAverage 
+
+ElementCopy <|-- ElementCopySpecial
+
+@enduml

@@ -1,10 +1,10 @@
 #include <iostream>
 #include <fstream>
 #include <string>
-#include <cstring>
 #include <type_traits>
 #include <stdexcept>
 #include <iomanip>
+#include <cstring>
 
 using namespace std;
 
@@ -243,6 +243,5 @@ int main() {
 
     cout << "\nМаксимальная емкость всех буферов: "
          << RingBuffer<double, 5>::getMaxCapacity() << endl;
-
     return 0;
 }

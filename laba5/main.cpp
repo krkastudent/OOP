@@ -32,8 +32,7 @@ private:
 
     static_assert(Capacity > 0, "Размер буфера должен быть больше нуля");
 
-    static_assert(is_arithmetic<T>::value || is_same<T, string>::value,
-                  "Данный тип не поддерживается");
+    static_assert(is_arithmetic<T>::value || is_same<T, string>::value, "Данный тип не поддерживается");
 
     T data[Capacity]{};
 
@@ -46,10 +45,92 @@ private:
     friend double movingAverage(const RingBuffer<U, N>& buffer);
 
 public:
-
     RingBuffer() {
         if (Capacity > maxCapacity) {
             maxCapacity = Capacity;
         }
+    }
+
+    void push(const T& value) {
+        size_t index;
+
+        if (count < Capacity) {
+            index = (head + count) % Capacity;
+            ++count;
+        }
+        else {
+            index = head;
+            head = (head + 1) % Capacity;
+        }
+
+        ElementCopy<T>::copy(data[index], value);
+    }
+
+    T pop() {
+        if (count == 0) {
+            throw out_of_range("Буфер пуст");
+        }
+
+        T result{};
+        ElementCopy<T>::copy(result, data[head]);
+
+        head = (head + 1) % Capacity;
+        --count;
+
+        return result;
+    }
+
+    T& front() {
+        if (count == 0) {
+            throw out_of_range("Буфер пуст");
+        }
+
+        return data[head];
+    }
+
+    const T& front() const {
+        if (count == 0) {
+            throw out_of_range("Буфер пуст");
+        }
+
+        return data[head];
+    }
+
+    T& back() {
+        if (count == 0) {
+            throw out_of_range("Буфер пуст");
+        }
+
+        size_t index = (head + count - 1) % Capacity;
+        return data[index];
+    }
+
+    const T& back() const {
+        if (count == 0) {
+            throw out_of_range("Буфер пуст");
+        }
+
+        size_t index = (head + count - 1) % Capacity;
+        return data[index];
+    }
+
+    size_t size() const {
+        return count;
+    }
+
+    bool empty() const {
+        return count == 0;
+    }
+
+    const T& operator[](size_t index) const {
+        if (index >= count) {
+            throw out_of_range("Неверный индекс элемента");
+        }
+
+        return data[(head + index) % Capacity];
+    }
+
+    static size_t getMaxCapacity() {
+        return maxCapacity;
     }
 };

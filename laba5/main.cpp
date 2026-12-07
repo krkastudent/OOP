@@ -134,3 +134,28 @@ public:
         return maxCapacity;
     }
 };
+
+template <typename T, size_t Capacity>
+void printBuffer(const RingBuffer<T, Capacity>& buffer) {
+    cout << "[ ";
+
+    for (size_t i = 0; i < buffer.size(); ++i) {
+        cout << buffer[i] << " ";
+    }
+
+    cout << "]" << endl;
+}
+
+template <>
+void printBuffer<double, 5>(const RingBuffer<double, 5>& buffer) {
+    cout << "[ ";
+
+    for (size_t i = 0; i < buffer.size(); ++i) {
+        cout << fixed << setprecision(2) << buffer[i] << " ";
+    }
+
+    cout << "]" << endl;
+
+    cout.unsetf(ios::fixed);
+    cout << setprecision(6);
+}

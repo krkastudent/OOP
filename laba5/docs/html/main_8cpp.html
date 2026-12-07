@@ -1,0 +1,298 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Лабораторная работа №5: Файл main.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Лабораторная работа №5
+   </div>
+   <div id="projectbrief">Вариант 6</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('main_8cpp.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Файл main.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Лабораторная работа №5. Шаблонные функции и классы.  
+<a href="#details">Подробнее...</a></p>
+<div class="textblock"><code>#include &lt;iostream&gt;</code><br />
+<code>#include &lt;fstream&gt;</code><br />
+<code>#include &lt;string&gt;</code><br />
+<code>#include &lt;cstring&gt;</code><br />
+<code>#include &lt;type_traits&gt;</code><br />
+<code>#include &lt;stdexcept&gt;</code><br />
+<code>#include &lt;iomanip&gt;</code><br />
+<code>#include &lt;cstddef&gt;</code><br />
+</div><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Классы</h2></td></tr>
+<tr class="memitem:BufferStatistics" id="r_BufferStatistics"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_buffer_statistics.html">BufferStatistics</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Общая статистика буферов.  <a href="struct_buffer_statistics.html#details">Подробнее...</a><br /></td></tr>
+<tr class="memitem:ElementCopy_3C_20T_2C_20IsTrivial_20_3E" id="r_ElementCopy_3C_20T_2C_20IsTrivial_20_3E"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_element_copy.html">ElementCopy&lt; T, IsTrivial &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Шаблон для копирования элементов.  <a href="struct_element_copy.html#details">Подробнее...</a><br /></td></tr>
+<tr class="memitem:ElementCopy_3C_20T_2C_20true_20_3E" id="r_ElementCopy_3C_20T_2C_20true_20_3E"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_element_copy_3_01_t_00_01true_01_4.html">ElementCopy&lt; T, true &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Частичная специализация для тривиально копируемых типов.  <a href="struct_element_copy_3_01_t_00_01true_01_4.html#details">Подробнее...</a><br /></td></tr>
+<tr class="memitem:RingBuffer_3C_20T_2C_20Capacity_20_3E" id="r_RingBuffer_3C_20T_2C_20Capacity_20_3E"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_ring_buffer.html">RingBuffer&lt; T, Capacity &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Шаблонный класс кольцевого буфера.  <a href="class_ring_buffer.html#details">Подробнее...</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Функции</h2></td></tr>
+<tr class="memitem:ab47a6234f6276b90783d3b60fedf6ebf" id="r_ab47a6234f6276b90783d3b60fedf6ebf"><td class="memTemplParams" colspan="2">template&lt;typename T, size_t Capacity&gt; </td></tr>
+<tr class="memitem:ab47a6234f6276b90783d3b60fedf6ebf template"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab47a6234f6276b90783d3b60fedf6ebf">printBuffer</a> (const <a class="el" href="class_ring_buffer.html">RingBuffer</a>&lt; T, Capacity &gt; &amp;buffer)</td></tr>
+<tr class="memdesc:ab47a6234f6276b90783d3b60fedf6ebf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Шаблонная функция вывода буфера.  <br /></td></tr>
+<tr class="memitem:a7d6eb69b0c71795bd26ae145ecdb1ecc" id="r_a7d6eb69b0c71795bd26ae145ecdb1ecc"><td class="memItemLeft">template&lt;&gt; </td></tr>
+<tr class="memitem:a7d6eb69b0c71795bd26ae145ecdb1ecc template"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a7d6eb69b0c71795bd26ae145ecdb1ecc">printBuffer&lt; double, 5 &gt;</a> (const <a class="el" href="class_ring_buffer.html">RingBuffer</a>&lt; double, 5 &gt; &amp;buffer)</td></tr>
+<tr class="memdesc:a7d6eb69b0c71795bd26ae145ecdb1ecc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Явная специализация функции вывода для double.  <br /></td></tr>
+<tr class="memitem:a2913c5f83c08623fa23f8f92e72ed55f" id="r_a2913c5f83c08623fa23f8f92e72ed55f"><td class="memTemplParams" colspan="2">template&lt;typename U, size_t N&gt; </td></tr>
+<tr class="memitem:a2913c5f83c08623fa23f8f92e72ed55f template"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a2913c5f83c08623fa23f8f92e72ed55f">movingAverage</a> (const <a class="el" href="class_ring_buffer.html">RingBuffer</a>&lt; U, N &gt; &amp;buffer)</td></tr>
+<tr class="memdesc:a2913c5f83c08623fa23f8f92e72ed55f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вычисление скользящего среднего.  <br /></td></tr>
+<tr class="memitem:ae66f6b31b5ad750f1fe042a706a4e3d4" id="r_ae66f6b31b5ad750f1fe042a706a4e3d4"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a> ()</td></tr>
+<tr class="memdesc:ae66f6b31b5ad750f1fe042a706a4e3d4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Главная функция программы.  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Лабораторная работа №5. Шаблонные функции и классы. </p>
+<p>Реализация кольцевого буфера <a class="el" href="class_ring_buffer.html" title="Шаблонный класс кольцевого буфера.">RingBuffer</a>. Вариант 6. </p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Функции</h2>
+<a id="ae66f6b31b5ad750f1fe042a706a4e3d4" name="ae66f6b31b5ad750f1fe042a706a4e3d4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae66f6b31b5ad750f1fe042a706a4e3d4">&#9670;&#160;</a></span>main()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int main </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Главная функция программы. </p>
+<p>Загружает 10 измерений из файла, проверяет работу кольцевого буфера и выводит результаты. </p><dl class="section return"><dt>Возвращает</dt><dd>0 при успешном выполнении программы. </dd></dl>
+<p>Создание буфера для пяти измерений температуры.</p>
+<p>Открытие файла с начальными данными.</p>
+<p>Считывание десяти значений из файла.</p>
+<p>Проверка буфера целых чисел.</p>
+<p>Проверка буфера строк.</p>
+<p>Вывод максимальной емкости всех буферов.</p>
+
+</div>
+</div>
+<a id="a2913c5f83c08623fa23f8f92e72ed55f" name="a2913c5f83c08623fa23f8f92e72ed55f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2913c5f83c08623fa23f8f92e72ed55f">&#9670;&#160;</a></span>movingAverage()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename U, size_t N&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">double movingAverage </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_ring_buffer.html">RingBuffer</a>&lt; U, N &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>buffer</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Вычисление скользящего среднего. </p>
+<p>Дружественная функция скользящего среднего.</p>
+<dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">U</td><td>Тип элементов. </td></tr>
+    <tr><td class="paramname">N</td><td>Емкость буфера. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">buffer</td><td>Исходный кольцевой буфер. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Среднее арифметическое элементов буфера.</dd></dl>
+<p>Доступ к закрытым полям осуществляется благодаря friend. </p>
+
+</div>
+</div>
+<a id="ab47a6234f6276b90783d3b60fedf6ebf" name="ab47a6234f6276b90783d3b60fedf6ebf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab47a6234f6276b90783d3b60fedf6ebf">&#9670;&#160;</a></span>printBuffer()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T, size_t Capacity&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">void printBuffer </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_ring_buffer.html">RingBuffer</a>&lt; T, Capacity &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>buffer</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Шаблонная функция вывода буфера. </p>
+<dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>Тип элементов. </td></tr>
+    <tr><td class="paramname">Capacity</td><td>Емкость буфера. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">buffer</td><td>Буфер для вывода. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a7d6eb69b0c71795bd26ae145ecdb1ecc" name="a7d6eb69b0c71795bd26ae145ecdb1ecc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7d6eb69b0c71795bd26ae145ecdb1ecc">&#9670;&#160;</a></span>printBuffer&lt; double, 5 &gt;()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="#ab47a6234f6276b90783d3b60fedf6ebf">printBuffer</a>&lt; double, 5 &gt; </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_ring_buffer.html">RingBuffer</a>&lt; double, 5 &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>buffer</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Явная специализация функции вывода для double. </p>
+<p>Выводит вещественные числа с двумя знаками после запятой. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">buffer</td><td>Буфер вещественных чисел. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="main_8cpp.html">main.cpp</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>
